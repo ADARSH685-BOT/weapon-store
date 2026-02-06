@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weapon Store - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <!-- Legal Disclaimer -->
+    <div class="disclaimer">
+        ⚠️ This is a demo project for educational purposes only. No real weapons are sold.
+    </div>
+
+    <!-- Login Container -->
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">
+                <h1>🎯 WEAPON STORE</h1>
+                <p>Demo Catalog System</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        placeholder="Enter your full name" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="licenseNumber">Gun License Number</label>
+                    <input 
+                        type="text" 
+                        id="licenseNumber" 
+                        placeholder="GUN-IND-XXXX" 
+                        required
+                    >
+                    <small>Format: GUN-IND-XXXX (X = any character)</small>
+                </div>
+
+                <div id="errorMessage" class="error-message"></div>
+
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+
+            <div class="login-footer">
+                <p>Educational Demo Only • No Real Transactions</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
